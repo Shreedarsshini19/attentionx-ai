@@ -21,4 +21,4 @@ This app allows users to input video content (transcript) and generates:
    streamlit run app.py
 
 ## Demo
-(Add your demo video link here)
+(https://drive.google.com/file/d/1SXELyvwyLpRvzHzgP12V9wHxrNE5mwrd/view?usp=drivesdk)
